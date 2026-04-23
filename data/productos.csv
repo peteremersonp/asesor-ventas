@@ -1,0 +1,31 @@
+ID,Nombre,Precio,Descripcion,Categoria,Stock,Marca
+1,Laptop Dell XPS 13,1200,"Laptop ultradelgada con pantalla 13 pulgadas, procesador Intel i7, 16GB RAM",Electrónicos,50,Dell
+2,iPhone 14 Pro,1100,"Smartphone con cámara avanzada, pantalla OLED, 128GB almacenamiento",Electrónicos,30,Apple
+3,Sofá Modular,800,"Sofá de 3 piezas, tela resistente, ideal para salas modernas",Muebles,20,IKEA
+4,Zapatos Deportivos Nike,150,"Zapatos para running, suela antideslizante, comodidad máxima",Ropa y Calzado,100,Nike
+5,Cafetera Espresso,200,"Máquina de café automática, prepara espresso y cappuccino",Electrodomésticos,40,Breville
+6,Bicicleta de Montaña,500,"Bicicleta con suspensión, 21 velocidades, marco de aluminio",Deportes,15,Trek
+7,Libro 'El Arte de la Guerra',25,"Clásico de estrategia militar, edición ilustrada",Libros,200,Penguin
+8,Auriculares Sony WH-1000XM4,300,"Auriculares inalámbricos con cancelación de ruido, batería 30h",Electrónicos,60,Sony
+9,Refrigerador Samsung,900,"Refrigerador de 2 puertas, capacidad 400L, eficiencia energética",Electrodomésticos,10,Samsung
+10,Cámara Canon EOS R,1500,"Cámara mirrorless, sensor full-frame, ideal para fotografía profesional",Fotografía,25,Canon
+11,Mesa de Comedor,600,"Mesa extensible para 6 personas, madera maciza",Muebles,12,Herman Miller
+12,Vestido de Noche,120,"Vestido elegante, tela seda, talla M",Ropa y Calzado,80,Zara
+13,Robot Aspirador Roomba,400,"Aspirador inteligente, navegación láser, compatible con app",Electrodomésticos,35,iRobot
+14,Guitarra Acústica Yamaha,250,"Guitarra de cuerdas nylon, sonido cálido, ideal para principiantes",Instrumentos,45,Yamaha
+15,Monitor 4K LG,350,"Monitor 27 pulgadas, resolución 4K, HDR10",Electrónicos,40,LG
+16,Juego de Ollas,100,"Set de 5 ollas antiadherentes, acero inoxidable",Cocina,70,Tefal
+17,Bicicleta Eléctrica,800,"Bicicleta con motor eléctrico, autonomía 50km, batería recargable",Deportes,8,Rad Power
+18,Novela '1984',20,"Distopía clásica de George Orwell, edición bolsillo",Libros,150,HarperCollins
+19,Smartwatch Garmin,300,"Reloj inteligente con GPS, monitor de salud, batería 7 días",Electrónicos,55,Garmin
+20,Lavadora Bosch,700,"Lavadora de carga frontal, capacidad 8kg, programas inteligentes",Electrodomésticos,15,Bosch
+21,Silla Ergonómica,200,"Silla de oficina con soporte lumbar, ajustable",Muebles,30,Herman Miller
+22,Zapatillas Casual,80,"Zapatillas cómodas para diario, suela de goma",Ropa y Calzado,120,Adidas
+23,Licuadora Oster,80,"Licuadora de alta potencia, jarra de vidrio, 5 velocidades",Electrodomésticos,50,Oster
+24,Teclado Mecánico Logitech,120,"Teclado gaming con switches mecánicos, retroiluminación RGB",Electrónicos,70,Logitech
+25,Cama King Size,1000,"Cama con colchón ortopédico, estructura de madera",Muebles,5,Sleep Number
+26,Chaqueta de Cuero,250,"Chaqueta clásica, cuero genuino, forro interior",Ropa y Calzado,60,Levi's
+27,Horno Microondas,150,"Microondas con grill, capacidad 25L, funciones inteligentes",Electrodomésticos,25,Whirlpool
+28,Tablet Samsung Galaxy,400,"Tablet con pantalla 10 pulgadas, 64GB, S Pen incluido",Electrónicos,45,Samsung
+29,Set de Maletas,300,"Maletas rígidas, 3 piezas, ruedas 360 grados",Viajes,20,Samsonite
+30,Libro de Cocina,30,"Recetas saludables, edición ilustrada",Libros,90,DK Publishing

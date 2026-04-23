@@ -1,0 +1,31 @@
+ID,Nombre,Email,Telefono,Direccion,Historial_Compras,Preferencias,Presupuesto_Estimado
+1,Juan Pérez,juan.perez@email.com,555-1234,Calle Falsa 123,Compra frecuente de electrónicos,Prefiere marcas premium,5000
+2,María García,maria.garcia@email.com,555-5678,Avenida Siempre Viva 456,Cliente nuevo,Interesada en productos ecológicos,3000
+3,Carlos López,carlos.lopez@email.com,555-9012,Calle del Sol 789,Historial de devoluciones,Busca calidad-precio,2000
+4,Ana Rodríguez,ana.rodriguez@email.com,555-3456,Plaza Mayor 101,Compra anual,Prefiere productos locales,4000
+5,Pedro Martínez,pedro.martinez@email.com,555-7890,Calle Luna 202,Cliente leal,Interesado en tecnología,6000
+6,Laura Sánchez,laura.sanchez@email.com,555-2345,Avenida Estrella 303,Primera compra,Busca ofertas,1500
+7,Diego Fernández,diego.fernandez@email.com,555-6789,Calle Río 404,Compra esporádica,Prefiere productos duraderos,3500
+8,Sofia Ramírez,sofia.ramirez@email.com,555-0123,Plaza Paz 505,Cliente VIP,Interesada en lujo,8000
+9,Miguel Torres,miguel.torres@email.com,555-4567,Calle Mar 606,Historial mixto,Busca variedad,2500
+10,Lucía Morales,lucia.morales@email.com,555-8901,Avenida Viento 707,Compra reciente,Prefiere sostenibilidad,4500
+11,Antonio Ruiz,antonio.ruiz@email.com,555-1235,Calle Tierra 808,Cliente antiguo,Interesado en gadgets,5500
+12,Isabel Jiménez,isabel.jimenez@email.com,555-5679,Plaza Sol 909,Compra ocasional,Busca simplicidad,1800
+13,Roberto Díaz,roberto.diaz@email.com,555-9013,Calle Agua 010,Historial positivo,Prefiere innovación,7000
+14,Carmen Vázquez,carmen.vazquez@email.com,555-3457,Avenida Fuego 111,Cliente nuevo,Interesada en accesorios,2200
+15,Francisco Herrera,francisco.herrera@email.com,555-7891,Calle Aire 212,Compra frecuente,Busca eficiencia,4800
+16,Patricia Castro,patricia.castro@email.com,555-2346,Plaza Luz 313,Historial de quejas,Prefiere servicio,3200
+17,Javier Ortega,javier.ortega@email.com,555-6780,Calle Flor 414,Cliente leal,Interesado en hogar,3800
+18,Raquel Delgado,raquel.delgado@email.com,555-0124,Avenida Nube 515,Compra anual,Busca calidad,5200
+19,Alberto Rubio,alberto.rubio@email.com,555-4568,Calle Estrella 616,Cliente VIP,Prefiere exclusivos,9000
+20,Beatriz Serrano,beatriz.serrano@email.com,555-8902,Plaza Luna 717,Compra esporádica,Interesada en moda,2600
+21,Manuel Vega,manuel.vega@email.com,555-1236,Calle Sol 818,Historial mixto,Busca durabilidad,4100
+22,Teresa Flores,teresa.flores@email.com,555-5670,Avenida Río 919,Cliente nuevo,Prefiere ecológico,2900
+23,Ricardo León,ricardo.leon@email.com,555-9014,Calle Paz 020,Compra reciente,Interesado en tecnología,6300
+24,Inés Peña,ines.pena@email.com,555-3458,Plaza Mayor 121,Cliente antiguo,Busca ofertas,1700
+25,Ángel Gutiérrez,angel.gutierrez@email.com,555-7892,Calle Viento 222,Compra frecuente,Prefiere premium,7500
+26,Concepción Medina,concepcion.medina@email.com,555-2347,Avenida Tierra 323,Historial positivo,Interesada en hogar,4300
+27,Emilio Aguilar,emilio.aguilar@email.com,555-6781,Calle Mar 424,Cliente leal,Busca variedad,3100
+28,Pilar Navarro,pilar.navarro@email.com,555-0125,Plaza Aire 525,Compra ocasional,Prefiere simplicidad,2000
+29,Adrián Blanco,adrian.blanco@email.com,555-4569,Calle Flor 626,Cliente VIP,Interesado en lujo,8500
+30,Elena Santana,elena.santana@email.com,555-8903,Avenida Luz 727,Compra esporádica,Busca sostenibilidad,3600
